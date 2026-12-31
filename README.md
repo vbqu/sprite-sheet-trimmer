@@ -1,8 +1,8 @@
-# SpriteTrim
+# Sprite Sheet Trimmer · SpriteTrim
 
 Remove transparent margins from an entire animation without making the character jump from frame to frame.
 
-**[Download ZIP](https://github.com/vbqu/SpriteTrim/archive/refs/heads/main.zip)** · by [vbqu](https://github.com/vbqu)
+**[Download ZIP](https://github.com/vbqu/sprite-sheet-trimmer/archive/refs/heads/main.zip)** · by [vbqu](https://github.com/vbqu)
 
 ![Shared crop and playback preview in SpriteTrim](preview.png)
 
@@ -22,7 +22,7 @@ Download the sheet alone or a ZIP with **sheet.png** and **frames.json**. Frames
 
 The source must be a uniform grid without gutters. Up to 64 rows and columns, 32 MiB, 16 megapixels and 8192 pixels per side. The pixel scan runs locally. Large sheets may pause the tab.
 
-For GIF export, open the resulting sheet in [SheetLoop](https://github.com/vbqu/SheetLoop).
+For GIF export, open the resulting sheet in [SheetLoop](https://github.com/vbqu/sprite-sheet-to-gif).
 
 
 ## Optional Windows setup
